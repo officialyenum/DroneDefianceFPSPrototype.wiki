@@ -1,3 +1,5 @@
+# Drone Defiance: Project Breakdown and Development Insights
+
 Drone Defiance is a solo-developed FPS game created in Unreal Engine 5.3, blending advanced AI behavior, environment design, weapon mechanics, and UI elements to deliver a high-stakes tactical experience. In this portfolio entry, I’ll dive into the technical processes, design choices, and challenges I encountered during development.
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/QRb8jdXyKHs/0.jpg)](https://www.youtube.com/embed/QRb8jdXyKHs "Drone Defiance - Official Gameplay Trailer")
