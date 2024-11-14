@@ -13,7 +13,7 @@ Characters and visual effects were sourced from Paragon assets on Unreal Engineâ
 
 ### Level Design:
 
-Starting with a default map, I arranged and customized the buildings to craft an immersive urban battleground. This modular approach allowed me to experiment with different layouts and optimize for player movement and combat flow. Strategic decal placements were added to guide players toward key locations in the level, a decision made after observing play testers who struggled with navigation.
+Starting with a modular building asset packs default map, I arranged and customized the buildings to craft an immersive urban battleground. This modular approach allowed me to experiment with different layouts and optimize for player movement and combat flow. Strategic decal placements were added to guide players toward key locations in the level, a decision made after observing play testers who struggled with navigation.
 
 ## Character and Animation Setup
 
